@@ -1,5 +1,12 @@
-# Hisab Vault
+# Hisab Vault v1.0.0
 
-Offline-first personal project records, payments, commitments, and overdraft tracking.
+A small, offline-first payment tracker. Record date, amount, mode, recipient, notes and a Google Drive file URL. The total is calculated in integer paise and updated after every add, edit or delete. Set the project name and existing Drive folder URL in Settings. Enter the estimated project cost at the top; the remaining balance automatically subtracts recorded payments. At the bottom, enter current unspent funds and named planned funding sources; the funding gap updates from the remaining balance minus both categories. Update available cash yourself when it changes, and remove amounts from planned sources when funds arrive to avoid double counting.
 
-Application source only; never commit your personal records or backups.
+## Run
+Serve the repository from any static HTTPS host. For local development: `python3 -m http.server 8080` and open http://localhost:8080. Add to Home Screen on iOS/Android.
+
+## Data and backup
+Payment records are saved in IndexedDB on this browser/device. No data is sent to GitHub or a backend. Drive files are linked, not copied; access relies on the user's existing Drive permissions. Links are limited to HTTPS Google Drive/Docs URLs. Settings supports password-encrypted AES-GCM backup export and restore (PBKDF2-SHA256, random salt and IV). Save the exported encrypted file in your Drive folder manually; automatic Drive backup/OAuth is not part of this deliberately small first release. Clearing browser data may erase local records. Keep your backup password safe.
+
+## Deploy
+With GitHub Pages, select the main branch and root folder, if your GitHub plan and repository visibility support Pages. Alternatively deploy these static files to a host that supports private source repositories. The hosted front end contains code only, never actual payment records. Do not commit exported backups or credentials.
