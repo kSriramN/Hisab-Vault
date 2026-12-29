@@ -1,4 +1,4 @@
-# Hisab Vault v1.2.0
+# Hisab Vault v1.3.0
 
 A small, offline-first payment tracker. Record date, amount, mode, recipient, notes and a Google Drive file URL. The total is calculated in integer paise and updated after every add, edit or delete. Mark payments outside the estimate with the exclusion checkbox: they still count in total paid, but not the applied amount, remaining cost or funding gap. Existing payments are included by default. Funding sources are displayed as a distinct list. Set the project name and existing Drive folder URL in Settings. Enter the estimated project cost at the top; the remaining balance automatically subtracts recorded payments. At the bottom, enter current unspent funds and named planned funding sources; the funding gap updates from the remaining balance minus both categories. Update available cash yourself when it changes, and remove amounts from planned sources when funds arrive to avoid double counting.
 
@@ -13,3 +13,6 @@ With GitHub Pages, select the main branch and root folder, if your GitHub plan a
 
 ## Bank loan funding
 Enter the expected total bank loan in Funding plan or from the estimate dashboard. The remaining expected loan = planned loan less payments explicitly marked as funded by the bank loan. Remaining cost is unchanged until actual payments are recorded. Own funding required = remaining cost minus expected undisbursed loan; the final gap also subtracts current available funds and other planned funding. Clearly named legacy bank/home/plot/housing loan funding sources roll into the dedicated loan field, not twice. Other cash and funding sources should be manually updated when funds arrive or are spent.
+
+## Receiving funds
+Use Move to available on a planned source or the bank loan. Enter the amount actually received (whole or partial) and date; available funds rise by the same amount as planned funding falls. A dated history is retained in backup. Loan amounts deposited in your account reduce outstanding expected loan; mark a payment as directly paid by the bank only if it was paid to the recipient by the bank, not from cash already transferred to available. Available funds are still manually adjusted as you spend them.
