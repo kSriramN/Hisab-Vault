@@ -1,4 +1,4 @@
-# Hisab Vault v2.1.0
+# Hisab Vault v2.2.0
 
 A small, offline-first payment tracker. Record date, amount, mode, recipient, notes and a Google Drive file URL. The total is calculated in integer paise and updated after every add, edit or delete. Mark payments outside the estimate with the exclusion checkbox: they still count in total paid, but not the applied amount, remaining cost or funding gap. Existing payments are included by default. Funding sources are displayed as a distinct list. Set the project name and existing Drive folder URL in Settings. Enter the estimated project cost at the top; the remaining balance automatically subtracts recorded payments. At the bottom, enter current unspent funds and named planned funding sources; the funding gap updates from the remaining balance minus both categories. Update available cash yourself when it changes, and remove amounts from planned sources when funds arrive to avoid double counting.
 
@@ -22,3 +22,6 @@ The overview shows estimated cost, progress, final funding gap and short funding
 
 ## Funding editing
 Add opens an empty single-source form. Pencil icons edit only the selected source, available balance, or bank loan. Source deletion leaves receipt history and available funds unchanged. Display uses a monochrome palette.
+
+## Loan status and overview
+Mark the loan as expected or sanctioned (with an optional date) in the loan editor. Sanction is not a payment or cash receipt; the balance stays unpaid until a payment is recorded. The overview reconciles the remaining property balance after applied payments, then subtracts pending loan, available funds and other planned funding to show the additional funding gap.
